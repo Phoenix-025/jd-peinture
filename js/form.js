@@ -43,6 +43,14 @@
 
   date.addEventListener("input", checkDate);
 
+  // Des espaces seuls ne comptent pas comme une réponse.
+  function checkText() {
+    form.querySelectorAll(".fields [minlength]").forEach(function (field) {
+      var tooShort = field.value && field.value.trim().length < field.minLength;
+      field.setCustomValidity(tooShort ? "le texte est trop court." : "");
+    });
+  }
+
   function labelFor(field) {
     if (field.getAttribute("data-label")) return field.getAttribute("data-label");
     var label = form.querySelector('label[for="' + field.id + '"]');
@@ -55,7 +63,7 @@
     if (field.validity.typeMismatch) return "le format n'est pas valide.";
     if (field.validity.tooShort) return "le texte est trop court.";
     if (field.validity.tooLong) return "le texte est trop long.";
-    if (field.validity.patternMismatch) return "utilisez des chiffres, des espaces ou des tirets.";
+    if (field.validity.patternMismatch) return "inscrivez au moins 10 chiffres, sans lettres.";
     if (field.validity.customError) return field.validationMessage;
     return "vérifiez cette information.";
   }
@@ -71,6 +79,7 @@
 
   form.querySelector("[type='submit']").addEventListener("click", function () {
     checkDate();
+    checkText();
     errors.replaceChildren();
     form.querySelectorAll("[aria-invalid]").forEach(function (field) {
       field.removeAttribute("aria-invalid");

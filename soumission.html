@@ -6,7 +6,7 @@
   <title>Demande de soumission | JD Peinture</title>
   <meta name="description" content="Demandez une soumission gratuite à JD Peinture pour un service de peinture à Montréal.">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'self' https://formsubmit.co; base-uri 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
   <meta name="theme-color" content="#074376">
   <link rel="icon" href="images/favicon.png" type="image/png">
   <link rel="stylesheet" href="css/base.css">
@@ -48,7 +48,6 @@
       <input type="hidden" name="_subject" value="Nouvelle demande de soumission — JD Peinture">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_next" value="">
-      <input type="hidden" name="_autoresponse" value="Bonjour, JD Peinture a bien reçu votre demande de soumission. Ce message ne confirme pas encore un rendez-vous. Nous vous recontacterons pour la suite. Si c'est urgent, appelez le (438) 408-3233.">
       <div class="hp" aria-hidden="true">
         <label for="site-web">Ne pas remplir</label>
         <input id="site-web" type="text" name="_honey" tabindex="-1" autocomplete="off">
@@ -61,7 +60,7 @@
         </div>
         <div>
           <label for="telephone">Téléphone</label>
-          <input id="telephone" name="Téléphone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" pattern="[0-9+().\s-]{10,20}" required>
+          <input id="telephone" name="Téléphone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" pattern="(?:[\s\(\)\.+\-]*[0-9]){10,15}\s*" required>
         </div>
         <div>
           <label for="courriel">Courriel</label>
