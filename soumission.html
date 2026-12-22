@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demande de soumission | JD Peinture</title>
+  <meta name="description" content="Demandez une soumission gratuite à JD Peinture pour un service de peinture à Montréal.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta name="theme-color" content="#074376">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="JD Peinture, accueil">
+      <img src="images/logo.webp" alt="" width="800" height="299">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="site-nav" aria-label="Navigation principale">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#realisations">Réalisations</a>
+      <a href="index.html#atelier">L'atelier</a>
+      <a class="nav-cta" href="soumission.html" aria-current="page">Soumission</a>
+    </nav>
+  </header>
+
+  <main id="contenu" class="form-layout">
+    <div>
+      <p class="eyebrow">Soumission gratuite</p>
+      <h1>Décrivez le service dont vous avez besoin.</h1>
+      <p class="intro-copy">Ce formulaire prépare une demande. Ce n'est pas encore un rendez-vous réservé : JD Peinture vous rappelle pour confirmer.</p>
+      <ol class="steps">
+        <li><span>01</span><span>Vous indiquez le service, l'endroit et une date si vous en avez une.</span></li>
+        <li><span>02</span><span>L'équipe reçoit la demande et vous contacte.</span></li>
+        <li><span>03</span><span>La soumission est confirmée avant le début des travaux.</span></li>
+      </ol>
+      <p class="intro-copy">Vous préférez parler ? <a href="tel:+14384083233">(438) 408-3233</a></p>
+    </div>
+
+    <form id="soumission" class="form-card" action="https://formsubmit.co/jdpeinture4@gmail.com" method="post">
+      <p id="service-choisi"></p>
+      <ul id="form-errors" class="form-errors" tabindex="-1"></ul>
+
+      <input type="hidden" name="_subject" value="Nouvelle demande de soumission — JD Peinture">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="">
+      <input type="hidden" name="_autoresponse" value="Bonjour, JD Peinture a bien reçu votre demande de soumission. Ce message ne confirme pas encore un rendez-vous. Nous vous recontacterons pour la suite. Si c'est urgent, appelez le (438) 408-3233.">
+      <div class="hp" aria-hidden="true">
+        <label for="site-web">Ne pas remplir</label>
+        <input id="site-web" type="text" name="_honey" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="fields">
+        <div>
+          <label for="nom">Nom</label>
+          <input id="nom" name="Nom" type="text" autocomplete="name" maxlength="80" minlength="2" required>
+        </div>
+        <div>
+          <label for="telephone">Téléphone</label>
+          <input id="telephone" name="Téléphone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" pattern="[0-9+().\s-]{10,20}" required>
+        </div>
+        <div>
+          <label for="courriel">Courriel</label>
+          <input id="courriel" name="email" type="email" autocomplete="email" maxlength="120" required>
+        </div>
+        <div>
+          <label for="service">Service</label>
+          <select id="service" name="Service" required>
+            <option value="">Choisir un service</option>
+            <option value="Peinture extérieure résidentielle">Peinture extérieure résidentielle</option>
+            <option value="Escaliers, rampes et métal">Escaliers, rampes et métal</option>
+            <option value="Terrasses et balcons">Terrasses et balcons</option>
+            <option value="Conseil de couleurs et transformation">Conseil de couleurs et transformation</option>
+          </select>
+        </div>
+        <div>
+          <label for="adresse">Ville ou adresse des travaux</label>
+          <input id="adresse" name="Adresse des travaux" type="text" autocomplete="street-address" maxlength="160" minlength="3" required>
+        </div>
+        <div>
+          <label for="date">Date souhaitée, si vous en avez une</label>
+          <input id="date" name="Date souhaitée" type="date">
+        </div>
+        <div>
+          <label for="message">Décrivez brièvement les travaux</label>
+          <textarea id="message" name="Message" maxlength="2000" minlength="10" required></textarea>
+        </div>
+        <div class="consent">
+          <input id="consentement" name="Consentement" type="checkbox" value="Oui" data-label="Consentement" required>
+          <label for="consentement">J'accepte que JD Peinture utilise ces renseignements pour répondre à ma demande. <a href="confidentialite.html">Lire la confidentialité</a>.</label>
+        </div>
+        <button class="button" type="submit">Envoyer la demande</button>
+        <p class="form-note">Une vérification anti-pourriel peut s'ouvrir avant l'envoi. Vos renseignements servent uniquement à préparer la soumission.</p>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <strong>JD Peinture</strong>
+      <p>S.E.N.C. · NEQ 3381811663 · Montréal</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="tel:+14384083233">(438) 408-3233</a></li>
+      <li><a href="mailto:jdpeinture4@gmail.com">jdpeinture4@gmail.com</a></li>
+      <li><a href="https://www.facebook.com/people/JD-Peinture/61588258107385/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+      <li><a href="confidentialite.html">Confidentialité</a></li>
+    </ul>
+    <p class="footer-note">Peinture résidentielle extérieure. La demande en ligne prépare une soumission : le rendez-vous est confirmé par l'équipe.</p>
+  </footer>
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/form.js" defer></script>
+</body>
+</html>
